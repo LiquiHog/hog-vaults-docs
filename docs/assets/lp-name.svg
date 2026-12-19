@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d">
+  <title id="t">How to read the LP name 8T-LH-HV-C10-S1d</title>
+  <desc id="d">The LP name 8T-LH-HV-C10-S1d split into its parts. 8T means 8 tokens. LH means LiquiHog. HV means HOG Vault. C10 means climb 10. S1d means fees settle in 1 day. Below it, the symbol H8C10v1: HOG Vault, 8 tokens, climb 10, version number.</desc>
+  <style>
+    .ink   { fill: #0f0f14; }
+    .muted { fill: #5a5e68; }
+    .glass { fill: none; stroke: #5a5e68; stroke-width: 3; }
+    .lid   { fill: #d6d6de; stroke: #5a5e68; stroke-width: 3; }
+    .lead  { stroke: #5a5e68; stroke-width: 1.5; stroke-dasharray: 3 4; fill: none; }
+    .axis  { stroke: #5a5e68; stroke-width: 2; fill: none; }
+    .algo  { fill: #257de0; }
+    .usdc  { fill: #00a888; }
+    .btc   { fill: #d28e05; }
+    .fee   { stroke: #e76624; stroke-width: 4; fill: none; stroke-linecap: round; }
+    .feebg { fill: #e76624; fill-opacity: 0.12; }
+    .good  { fill: #12803f; }
+    .p1 { fill: #6a4ce2; } .p2 { fill: #257de0; } .p3 { fill: #00a888; } .p4 { fill: #e76624; } .p5 { fill: #e24d8b; }
+    .s1 { stroke: #6a4ce2; } .s2 { stroke: #257de0; } .s3 { stroke: #00a888; } .s4 { stroke: #e76624; } .s5 { stroke: #e24d8b; }
+    .algo-s { stroke: #257de0; } .usdc-s { stroke: #00a888; }
+    .slice { fill: none; stroke: #0f0f14; stroke-width: 3; }
+    .coin  { fill: #2a66f5; }
+    text   { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono  { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .big   { font-size: 21px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 600; }
+    .small { font-size: 14px; }
+    .in    { fill: #ffffff; font-size: 16px; font-weight: 700; }
+    .in-dark { fill: #0f0f14; font-size: 16px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #f2f3f5; }
+      .muted { fill: #9296a0; }
+      .glass, .lead, .axis { stroke: #9296a0; }
+      .lid   { fill: #343740; stroke: #9296a0; }
+      .algo  { fill: #338ced; }
+      .usdc  { fill: #00b894; }
+      .btc   { fill: #f2a600; }
+      .fee   { stroke: #f47230; }
+      .feebg { fill: #f47230; fill-opacity: 0.16; }
+      .good  { fill: #2ecc71; }
+      .p1 { fill: #9887ef; } .p2 { fill: #338ced; } .p3 { fill: #00b894; } .p4 { fill: #f47230; } .p5 { fill: #ee7fac; }
+      .s1 { stroke: #9887ef; } .s2 { stroke: #338ced; } .s3 { stroke: #00b894; } .s4 { stroke: #f47230; } .s5 { stroke: #ee7fac; }
+      .algo-s { stroke: #338ced; } .usdc-s { stroke: #00b894; }
+      .slice { stroke: #f2f3f5; }
+      .coin  { fill: #6ea4ff; }
+    }
+  </style>
+  <text class="small muted" x="320" y="36" text-anchor="middle">LP token name</text>
+  <g class="mono" font-size="40" font-weight="700">
+    <text class="p1" x="152.0"    y="94" text-anchor="middle">8T</text>
+    <text class="muted" x="188.0" y="94" text-anchor="middle">-</text>
+    <text class="p2" x="224.0"    y="94" text-anchor="middle">LH</text>
+    <text class="muted" x="260.0" y="94" text-anchor="middle">-</text>
+    <text class="p3" x="296.0"    y="94" text-anchor="middle">HV</text>
+    <text class="muted" x="332.0" y="94" text-anchor="middle">-</text>
+    <text class="p4" x="380.0" y="94" text-anchor="middle">C10</text>
+    <text class="muted" x="428.0" y="94" text-anchor="middle">-</text>
+    <text class="p5" x="476.0" y="94" text-anchor="middle">S1d</text>
+  </g>
+  <g stroke-width="4" stroke-linecap="round">
+    <line class="s1" x1="132.8"  y1="108" x2="171.2"  y2="108"/>
+    <line class="s2" x1="204.8"  y1="108" x2="243.2"  y2="108"/>
+    <line class="s3" x1="276.8"  y1="108" x2="315.2"  y2="108"/>
+    <line class="s4" x1="348.8"  y1="108" x2="411.2" y2="108"/>
+    <line class="s5" x1="444.8" y1="108" x2="507.2" y2="108"/>
+  </g>
+  <text class="small ink" x="152.0"    y="134" text-anchor="middle">8 tokens</text>
+  <text class="small ink" x="224.0"    y="158" text-anchor="middle">LiquiHog</text>
+  <text class="small ink" x="296.0"    y="134" text-anchor="middle">HOG Vault</text>
+  <text class="small ink" x="380.0" y="158" text-anchor="middle">climb 10</text>
+  <text class="small ink" x="476.0" y="134" text-anchor="middle">settles in 1 day</text>
+
+  <text class="small muted" x="320" y="214" text-anchor="middle">LP token symbol</text>
+  <text class="mono ink" x="320" y="250" font-size="28" font-weight="700" text-anchor="middle">H8C10v1</text>
+  <text class="small muted" x="320" y="280" text-anchor="middle">HOG Vault · 8 tokens · climb 10 · version number</text>
+</svg>

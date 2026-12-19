@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" role="img" aria-labelledby="t d">
+  <title id="t">An even deposit next to a deposit of only one token</title>
+  <desc id="d">Left: an even deposit of ALGO, USDC and BTC in the vault's own proportions goes straight in, with no fee. Right: a deposit of only ALGO. Half of it is swapped into USDC and BTC first, and only that swapped half pays the fee. Both end with LP tokens.</desc>
+  <style>
+    .ink   { fill: #0f0f14; }
+    .muted { fill: #5a5e68; }
+    .glass { fill: none; stroke: #5a5e68; stroke-width: 3; }
+    .lid   { fill: #d6d6de; stroke: #5a5e68; stroke-width: 3; }
+    .lead  { stroke: #5a5e68; stroke-width: 1.5; stroke-dasharray: 3 4; fill: none; }
+    .axis  { stroke: #5a5e68; stroke-width: 2; fill: none; }
+    .algo  { fill: #257de0; }
+    .usdc  { fill: #00a888; }
+    .btc   { fill: #d28e05; }
+    .fee   { stroke: #e76624; stroke-width: 4; fill: none; stroke-linecap: round; }
+    .feebg { fill: #e76624; fill-opacity: 0.12; }
+    .good  { fill: #12803f; }
+    .p1 { fill: #6a4ce2; } .p2 { fill: #257de0; } .p3 { fill: #00a888; } .p4 { fill: #e76624; } .p5 { fill: #e24d8b; }
+    .s1 { stroke: #6a4ce2; } .s2 { stroke: #257de0; } .s3 { stroke: #00a888; } .s4 { stroke: #e76624; } .s5 { stroke: #e24d8b; }
+    .algo-s { stroke: #257de0; } .usdc-s { stroke: #00a888; }
+    .slice { fill: none; stroke: #0f0f14; stroke-width: 3; }
+    .coin  { fill: #2a66f5; }
+    text   { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono  { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .big   { font-size: 21px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 600; }
+    .small { font-size: 14px; }
+    .in    { fill: #ffffff; font-size: 16px; font-weight: 700; }
+    .in-dark { fill: #0f0f14; font-size: 16px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #f2f3f5; }
+      .muted { fill: #9296a0; }
+      .glass, .lead, .axis { stroke: #9296a0; }
+      .lid   { fill: #343740; stroke: #9296a0; }
+      .algo  { fill: #338ced; }
+      .usdc  { fill: #00b894; }
+      .btc   { fill: #f2a600; }
+      .fee   { stroke: #f47230; }
+      .feebg { fill: #f47230; fill-opacity: 0.16; }
+      .good  { fill: #2ecc71; }
+      .p1 { fill: #9887ef; } .p2 { fill: #338ced; } .p3 { fill: #00b894; } .p4 { fill: #f47230; } .p5 { fill: #ee7fac; }
+      .s1 { stroke: #9887ef; } .s2 { stroke: #338ced; } .s3 { stroke: #00b894; } .s4 { stroke: #f47230; } .s5 { stroke: #ee7fac; }
+      .algo-s { stroke: #338ced; } .usdc-s { stroke: #00b894; }
+      .slice { stroke: #f2f3f5; }
+      .coin  { fill: #6ea4ff; }
+    }
+  </style>
+  <defs>
+    <marker id="hd" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="muted" d="M0 0 L10 5 L0 10 Z"/></marker>
+  </defs>
+
+  <text class="label ink" x="160" y="40" text-anchor="middle">Even deposit</text>
+  <text class="label ink" x="480" y="40" text-anchor="middle">Only ALGO</text>
+
+  <!-- Left: even -->
+  <rect class="algo" x="40"  y="70" width="120" height="40" rx="4"/>
+  <rect class="usdc" x="160" y="70" width="72"  height="40"/>
+  <rect class="btc"  x="232" y="70" width="48"  height="40" rx="4"/>
+  <text class="in" x="100" y="96" text-anchor="middle">ALGO</text>
+  <text class="in" x="196" y="96" text-anchor="middle">USDC</text>
+  <text class="in-dark" x="256" y="96" text-anchor="middle">BTC</text>
+  <text class="small muted" x="160" y="134" text-anchor="middle">Every token, in the vault's proportions</text>
+  <line class="axis" x1="160" y1="146" x2="160" y2="186" stroke-width="2" marker-end="url(#hd)"/>
+  <text class="label ink" x="160" y="216" text-anchor="middle">Goes straight in</text>
+  <text class="label good" x="160" y="240" text-anchor="middle">No fee</text>
+  <line class="axis" x1="160" y1="254" x2="160" y2="282" stroke-width="2" marker-end="url(#hd)"/>
+
+  <!-- Right: one token -->
+  <rect class="algo" x="360" y="70" width="240" height="40" rx="4"/>
+  <text class="in" x="480" y="96" text-anchor="middle">ALGO</text>
+  <line class="axis" x1="480" y1="116" x2="480" y2="156" stroke-width="2" marker-end="url(#hd)"/>
+  <text class="small muted" x="490" y="142">half is swapped</text>
+  <rect class="algo" x="360" y="166" width="120" height="40" rx="4"/>
+  <rect class="usdc" x="480" y="166" width="72"  height="40"/>
+  <rect class="btc"  x="552" y="166" width="48"  height="40" rx="4"/>
+  <text class="in" x="420" y="192" text-anchor="middle">ALGO</text>
+  <text class="in" x="516" y="192" text-anchor="middle">USDC</text>
+  <text class="in-dark" x="576" y="192" text-anchor="middle">BTC</text>
+  <path class="axis" d="M482 214 V222 H598 V214" stroke-width="2"/>
+  <text class="label ink" x="540" y="244" text-anchor="middle">Fee on this</text>
+  <text class="label ink" x="540" y="264" text-anchor="middle">part only</text>
+  <line class="axis" x1="480" y1="254" x2="480" y2="282" stroke-width="2" marker-end="url(#hd)"/>
+
+  <!-- LP tokens -->
+  <circle class="coin" cx="160" cy="318" r="26"/>
+  <text class="in" x="160" y="324" text-anchor="middle">LP</text>
+  <circle class="coin" cx="480" cy="318" r="26"/>
+  <text class="in" x="480" y="324" text-anchor="middle">LP</text>
+  <text class="small ink" x="160" y="370" text-anchor="middle">Your LP tokens</text>
+  <text class="small ink" x="480" y="370" text-anchor="middle">Your LP tokens</text>
+</svg>

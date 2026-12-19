@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t d">
+  <title id="t">What a swap does to the vault</title>
+  <desc id="d">Two jars. Before the swap the vault holds its usual mix of ALGO, USDC and BTC. Someone swaps ALGO for USDC: ALGO goes in and USDC comes out. After the swap the ALGO layer is bigger, the USDC layer is smaller and BTC is unchanged, so ALGO is a little cheaper in the vault.</desc>
+  <style>
+    .ink   { fill: #0f0f14; }
+    .muted { fill: #5a5e68; }
+    .glass { fill: none; stroke: #5a5e68; stroke-width: 3; }
+    .lid   { fill: #d6d6de; stroke: #5a5e68; stroke-width: 3; }
+    .lead  { stroke: #5a5e68; stroke-width: 1.5; stroke-dasharray: 3 4; fill: none; }
+    .axis  { stroke: #5a5e68; stroke-width: 2; fill: none; }
+    .algo  { fill: #257de0; }
+    .usdc  { fill: #00a888; }
+    .btc   { fill: #d28e05; }
+    .fee   { stroke: #e76624; stroke-width: 4; fill: none; stroke-linecap: round; }
+    .feebg { fill: #e76624; fill-opacity: 0.12; }
+    .good  { fill: #12803f; }
+    .p1 { fill: #6a4ce2; } .p2 { fill: #257de0; } .p3 { fill: #00a888; } .p4 { fill: #e76624; } .p5 { fill: #e24d8b; }
+    .s1 { stroke: #6a4ce2; } .s2 { stroke: #257de0; } .s3 { stroke: #00a888; } .s4 { stroke: #e76624; } .s5 { stroke: #e24d8b; }
+    .algo-s { stroke: #257de0; } .usdc-s { stroke: #00a888; }
+    .slice { fill: none; stroke: #0f0f14; stroke-width: 3; }
+    .coin  { fill: #2a66f5; }
+    text   { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono  { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .big   { font-size: 21px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 600; }
+    .small { font-size: 14px; }
+    .in    { fill: #ffffff; font-size: 16px; font-weight: 700; }
+    .in-dark { fill: #0f0f14; font-size: 16px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #f2f3f5; }
+      .muted { fill: #9296a0; }
+      .glass, .lead, .axis { stroke: #9296a0; }
+      .lid   { fill: #343740; stroke: #9296a0; }
+      .algo  { fill: #338ced; }
+      .usdc  { fill: #00b894; }
+      .btc   { fill: #f2a600; }
+      .fee   { stroke: #f47230; }
+      .feebg { fill: #f47230; fill-opacity: 0.16; }
+      .good  { fill: #2ecc71; }
+      .p1 { fill: #9887ef; } .p2 { fill: #338ced; } .p3 { fill: #00b894; } .p4 { fill: #f47230; } .p5 { fill: #ee7fac; }
+      .s1 { stroke: #9887ef; } .s2 { stroke: #338ced; } .s3 { stroke: #00b894; } .s4 { stroke: #f47230; } .s5 { stroke: #ee7fac; }
+      .algo-s { stroke: #338ced; } .usdc-s { stroke: #00b894; }
+      .slice { stroke: #f2f3f5; }
+      .coin  { fill: #6ea4ff; }
+    }
+  </style>
+  <defs>
+    <clipPath id="j1"><path d="M60 100 H220 Q230 100 230 112 V300 Q230 320 210 320 H70 Q50 320 50 300 V112 Q50 100 60 100 Z"/></clipPath>
+    <clipPath id="j2"><path d="M420 100 H580 Q590 100 590 112 V300 Q590 320 570 320 H430 Q410 320 410 300 V112 Q410 100 420 100 Z"/></clipPath>
+    <marker id="ha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="algo" d="M0 0 L10 5 L0 10 Z"/></marker>
+  </defs>
+
+  <text class="label ink" x="140" y="44" text-anchor="middle">Before</text>
+  <text class="label ink" x="500" y="44" text-anchor="middle">After</text>
+
+  <g clip-path="url(#j1)">
+    <rect class="btc"  x="40" y="120" width="200" height="40"/>
+    <rect class="usdc" x="40" y="160" width="200" height="60"/>
+    <rect class="algo" x="40" y="220" width="200" height="100"/>
+  </g>
+  <path class="glass" d="M60 100 H220 Q230 100 230 112 V300 Q230 320 210 320 H70 Q50 320 50 300 V112 Q50 100 60 100 Z"/>
+  <rect class="lid" x="40" y="70" width="200" height="24" rx="6"/>
+  <text class="in-dark" x="140" y="146" text-anchor="middle">BTC</text>
+  <text class="in" x="140" y="196" text-anchor="middle">USDC</text>
+  <text class="in" x="140" y="276" text-anchor="middle">ALGO</text>
+
+  <g clip-path="url(#j2)">
+    <rect class="btc"  x="400" y="115" width="200" height="40"/>
+    <rect class="usdc" x="400" y="155" width="200" height="40"/>
+    <rect class="algo" x="400" y="195" width="200" height="125"/>
+  </g>
+  <path class="glass" d="M420 100 H580 Q590 100 590 112 V300 Q590 320 570 320 H430 Q410 320 410 300 V112 Q410 100 420 100 Z"/>
+  <rect class="lid" x="400" y="70" width="200" height="24" rx="6"/>
+  <text class="in-dark" x="500" y="141" text-anchor="middle">BTC</text>
+  <text class="in" x="500" y="181" text-anchor="middle">USDC</text>
+  <text class="in" x="500" y="264" text-anchor="middle">ALGO</text>
+
+  <line class="algo-s" x1="252" y1="210" x2="386" y2="210" stroke-width="4" marker-end="url(#ha)"/>
+  <text class="small ink" x="319" y="176" text-anchor="middle">Someone swaps</text>
+  <text class="small ink" x="319" y="196" text-anchor="middle">ALGO for USDC</text>
+  <text class="small muted" x="319" y="236" text-anchor="middle">ALGO goes in,</text>
+  <text class="small muted" x="319" y="254" text-anchor="middle">USDC comes out</text>
+
+  <text class="small muted" x="320" y="360" text-anchor="middle">More ALGO and less USDC: ALGO is now a little cheaper in the vault.</text>
+</svg>

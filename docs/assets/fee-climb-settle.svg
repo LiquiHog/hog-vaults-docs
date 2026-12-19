@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" role="img" aria-labelledby="t d">
+  <title id="t">A token's fee climbs when it is pushed, then settles back</title>
+  <desc id="d">A line chart of one token's fee over time. It starts flat at the starting fee. While swaps keep pushing the token the same way, the fee climbs faster and faster. When the pushing stops, the fee slowly settles back down to the starting fee. The time that takes is the settle time.</desc>
+  <style>
+    .ink   { fill: #0f0f14; }
+    .muted { fill: #5a5e68; }
+    .glass { fill: none; stroke: #5a5e68; stroke-width: 3; }
+    .lid   { fill: #d6d6de; stroke: #5a5e68; stroke-width: 3; }
+    .lead  { stroke: #5a5e68; stroke-width: 1.5; stroke-dasharray: 3 4; fill: none; }
+    .axis  { stroke: #5a5e68; stroke-width: 2; fill: none; }
+    .algo  { fill: #257de0; }
+    .usdc  { fill: #00a888; }
+    .btc   { fill: #d28e05; }
+    .fee   { stroke: #e76624; stroke-width: 4; fill: none; stroke-linecap: round; }
+    .feebg { fill: #e76624; fill-opacity: 0.12; }
+    .good  { fill: #12803f; }
+    .p1 { fill: #6a4ce2; } .p2 { fill: #257de0; } .p3 { fill: #00a888; } .p4 { fill: #e76624; } .p5 { fill: #e24d8b; }
+    .s1 { stroke: #6a4ce2; } .s2 { stroke: #257de0; } .s3 { stroke: #00a888; } .s4 { stroke: #e76624; } .s5 { stroke: #e24d8b; }
+    .algo-s { stroke: #257de0; } .usdc-s { stroke: #00a888; }
+    .slice { fill: none; stroke: #0f0f14; stroke-width: 3; }
+    .coin  { fill: #2a66f5; }
+    text   { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono  { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .big   { font-size: 21px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 600; }
+    .small { font-size: 14px; }
+    .in    { fill: #ffffff; font-size: 16px; font-weight: 700; }
+    .in-dark { fill: #0f0f14; font-size: 16px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #f2f3f5; }
+      .muted { fill: #9296a0; }
+      .glass, .lead, .axis { stroke: #9296a0; }
+      .lid   { fill: #343740; stroke: #9296a0; }
+      .algo  { fill: #338ced; }
+      .usdc  { fill: #00b894; }
+      .btc   { fill: #f2a600; }
+      .fee   { stroke: #f47230; }
+      .feebg { fill: #f47230; fill-opacity: 0.16; }
+      .good  { fill: #2ecc71; }
+      .p1 { fill: #9887ef; } .p2 { fill: #338ced; } .p3 { fill: #00b894; } .p4 { fill: #f47230; } .p5 { fill: #ee7fac; }
+      .s1 { stroke: #9887ef; } .s2 { stroke: #338ced; } .s3 { stroke: #00b894; } .s4 { stroke: #f47230; } .s5 { stroke: #ee7fac; }
+      .algo-s { stroke: #338ced; } .usdc-s { stroke: #00b894; }
+      .slice { stroke: #f2f3f5; }
+      .coin  { fill: #6ea4ff; }
+    }
+  </style>
+  <defs>
+    <marker id="hs" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="muted" d="M0 0 L10 5 L0 10 Z"/></marker>
+  </defs>
+  <rect class="feebg" x="150" y="60" width="180" height="240"/>
+  <text class="small ink" x="240" y="84" text-anchor="middle">Swaps keep pushing</text>
+  <text class="small ink" x="240" y="102" text-anchor="middle">the token one way:</text>
+  <text class="small ink" x="240" y="120" text-anchor="middle">its fee climbs</text>
+
+  <text class="small ink" x="470" y="160" text-anchor="middle">No more pushing:</text>
+  <text class="small ink" x="470" y="178" text-anchor="middle">the fee settles back</text>
+
+  <line class="lead" x1="70" y1="270" x2="590" y2="270"/>
+  <text class="small muted" x="580" y="290" text-anchor="end">Starting fee</text>
+
+  <path class="axis" d="M70 50 V300 H590"/>
+  <text class="small ink" x="70" y="40" text-anchor="middle">Fee</text>
+  <text class="small ink" x="598" y="305">Time</text>
+
+  <path class="fee" d="M70 270 H150 C250 270 305 225 330 120 C360 205 440 262 585 268"/>
+
+  <line class="axis" x1="336" y1="325" x2="560" y2="325" marker-start="url(#hs)" marker-end="url(#hs)" stroke-width="1.5"/>
+  <text class="small muted" x="448" y="350" text-anchor="middle">Settle time</text>
+</svg>

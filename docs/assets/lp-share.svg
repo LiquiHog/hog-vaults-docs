@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="t d">
+  <title id="t">An LP token is a slice of the whole vault</title>
+  <desc id="d">A jar of ALGO, USDC and BTC with a thin slice cut through every layer. Owning 10 percent of the LP tokens means owning 10 percent of every token in the vault: in a 100,000 dollar vault, 5,000 dollars of ALGO, 3,000 of USDC and 2,000 of BTC.</desc>
+  <style>
+    .ink   { fill: #0f0f14; }
+    .muted { fill: #5a5e68; }
+    .glass { fill: none; stroke: #5a5e68; stroke-width: 3; }
+    .lid   { fill: #d6d6de; stroke: #5a5e68; stroke-width: 3; }
+    .lead  { stroke: #5a5e68; stroke-width: 1.5; stroke-dasharray: 3 4; fill: none; }
+    .axis  { stroke: #5a5e68; stroke-width: 2; fill: none; }
+    .algo  { fill: #257de0; }
+    .usdc  { fill: #00a888; }
+    .btc   { fill: #d28e05; }
+    .fee   { stroke: #e76624; stroke-width: 4; fill: none; stroke-linecap: round; }
+    .feebg { fill: #e76624; fill-opacity: 0.12; }
+    .good  { fill: #12803f; }
+    .p1 { fill: #6a4ce2; } .p2 { fill: #257de0; } .p3 { fill: #00a888; } .p4 { fill: #e76624; } .p5 { fill: #e24d8b; }
+    .s1 { stroke: #6a4ce2; } .s2 { stroke: #257de0; } .s3 { stroke: #00a888; } .s4 { stroke: #e76624; } .s5 { stroke: #e24d8b; }
+    .algo-s { stroke: #257de0; } .usdc-s { stroke: #00a888; }
+    .slice { fill: none; stroke: #0f0f14; stroke-width: 3; }
+    .coin  { fill: #2a66f5; }
+    text   { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono  { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+    .big   { font-size: 21px; font-weight: 700; }
+    .label { font-size: 17px; font-weight: 600; }
+    .small { font-size: 14px; }
+    .in    { fill: #ffffff; font-size: 16px; font-weight: 700; }
+    .in-dark { fill: #0f0f14; font-size: 16px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #f2f3f5; }
+      .muted { fill: #9296a0; }
+      .glass, .lead, .axis { stroke: #9296a0; }
+      .lid   { fill: #343740; stroke: #9296a0; }
+      .algo  { fill: #338ced; }
+      .usdc  { fill: #00b894; }
+      .btc   { fill: #f2a600; }
+      .fee   { stroke: #f47230; }
+      .feebg { fill: #f47230; fill-opacity: 0.16; }
+      .good  { fill: #2ecc71; }
+      .p1 { fill: #9887ef; } .p2 { fill: #338ced; } .p3 { fill: #00b894; } .p4 { fill: #f47230; } .p5 { fill: #ee7fac; }
+      .s1 { stroke: #9887ef; } .s2 { stroke: #338ced; } .s3 { stroke: #00b894; } .s4 { stroke: #f47230; } .s5 { stroke: #ee7fac; }
+      .algo-s { stroke: #338ced; } .usdc-s { stroke: #00b894; }
+      .slice { stroke: #f2f3f5; }
+      .coin  { fill: #6ea4ff; }
+    }
+  </style>
+  <clipPath id="jar"><path d="M78 92 H282 Q292 92 292 104 V312 Q292 332 272 332 H88 Q68 332 68 312 V104 Q68 92 78 92 Z"/></clipPath>
+  <g clip-path="url(#jar)">
+    <rect class="btc"  x="60" y="92"  width="240" height="48"/>
+    <rect class="usdc" x="60" y="140" width="240" height="72"/>
+    <rect class="algo" x="60" y="212" width="240" height="120"/>
+  </g>
+  <path class="glass" d="M78 92 H282 Q292 92 292 104 V312 Q292 332 272 332 H88 Q68 332 68 312 V104 Q68 92 78 92 Z"/>
+  <rect class="lid" x="58" y="62" width="244" height="26" rx="6"/>
+  <rect class="slice" x="244" y="88" width="24" height="248" rx="3"/>
+  <line class="lead" x1="272" y1="212" x2="330" y2="212"/>
+
+  <text class="big ink" x="340" y="120">10% of the LP tokens</text>
+  <text class="small muted" x="340" y="144">is 10% of every token in the vault</text>
+
+  <rect class="algo" x="340" y="176" width="16" height="16" rx="3"/>
+  <text class="label ink" x="366" y="190">$5,000 of ALGO</text>
+  <rect class="usdc" x="340" y="208" width="16" height="16" rx="3"/>
+  <text class="label ink" x="366" y="222">$3,000 of USDC</text>
+  <rect class="btc" x="340" y="240" width="16" height="16" rx="3"/>
+  <text class="label ink" x="366" y="254">$2,000 of BTC</text>
+
+  <text class="small muted" x="340" y="290">in a vault worth $100,000</text>
+</svg>
