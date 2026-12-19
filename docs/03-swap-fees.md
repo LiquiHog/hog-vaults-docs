@@ -32,7 +32,7 @@ The [example vault](example-vault.md#how-a-tokens-fee-climbs) shows how far and 
 
 When a token suddenly loses most of its value, traders rush to sell it to every vault that still pays the old price. In many pools they can take nearly all the good tokens within hours.
 
-Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited.
+Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited. How much depends on the vault's climb. [Classic](08-creating-a-vault.md#suggested-settings) vaults have almost none.
 
 ## Things that don't avoid the fee
 

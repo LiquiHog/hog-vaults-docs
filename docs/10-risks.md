@@ -12,7 +12,9 @@ The result: you end up with a little less than if you had simply held the same t
 
 You own part of **every** token in the vault. If one of them falls, your deposit falls with it.
 
-If a token suddenly loses almost all its value, traders sell it into the vault in return for the good tokens. The vault's [climbing fee](03-swap-fees.md#why-the-fee-works-this-way) makes each extra sale cost more, so the selling slows down and stops being worth it. Depositors still lose some of the good tokens, but the vault isn't emptied all at once. If selling carries on for days as the fee settles, the losses keep adding up.
+If a token suddenly loses almost all its value, traders sell it into the vault in return for the good tokens. The vault's [climbing fee](03-swap-fees.md#why-the-fee-works-this-way) makes each extra sale cost more, so the selling slows down and stops being worth it. Depositors still lose some of the good tokens.
+
+How much the fee protects depends on the vault's [climb](03-swap-fees.md#the-fee-climbs-when-a-token-is-pushed). With a higher climb, the selling stops sooner. A [Classic](08-creating-a-vault.md#suggested-settings) vault has almost no protection: like a regular pool, traders can take most of the good tokens. If selling carries on for days as the fee settles, the losses keep adding up.
 
 - **The protection is strongest at the start.** As the fee settles back, selling can begin again.
 - **A slow decline over weeks is followed all the way down,** because each small push has time to settle.
