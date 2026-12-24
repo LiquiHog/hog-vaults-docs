@@ -4,6 +4,8 @@
 
 A basket holds two to eight tokens in set shares. You can swap between its tokens, or deposit and earn a share of every swap fee.
 
+There are two kinds. In a **climbing basket**, a token's fee rises when trading keeps pushing it one way. A **flat basket** has one fee that never changes.
+
 This guide explains how baskets work in plain words. No technical knowledge needed.
 
 New here? Start with [What is a basket?](docs/01-what-is-a-basket.md)

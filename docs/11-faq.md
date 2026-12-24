@@ -3,6 +3,9 @@
 **What is a basket?**
 A shared collection of two to eight tokens on Algorand. You can swap between its tokens, or deposit and earn a share of the fees. See [What is a basket?](01-what-is-a-basket.md)
 
+**What is the difference between climbing and flat baskets?**
+In a climbing basket, each token's fee rises when trading keeps pushing it one way, which protects depositors if a token collapses. A flat basket has one fee that never changes, and no such protection. See [Two kinds of basket](01-what-is-a-basket.md#two-kinds-of-basket).
+
 **Can I always get my money out?**
 The even withdrawal has no fee, and nothing that happens in the market can block it. See [Withdrawing](05-withdrawing.md).
 
@@ -16,10 +19,10 @@ Yes. See [Risks](10-risks.md).
 No one can pause a basket, change its fees or settings, add or remove a token, or take other people's deposits, not even LiquiHog. A basket is only as good as the tokens in it, so make sure you trust every token it holds.
 
 **Why is the fee higher than the starting fee?**
-Your swap is large for the basket, or others have recently pushed one of its tokens the same way. A smaller amount, waiting, or swapping the other way costs less. See [Swap fees](03-swap-fees.md).
+In a climbing basket: your swap is large for the basket, or others have recently pushed one of its tokens the same way. A smaller amount, waiting, or swapping the other way costs less. See [Swap fees](03-swap-fees.md).
 
 **Is a big swap cheaper if I split it?**
-No. Many small swaps cost the same as one big one.
+In a climbing basket, no. Many small swaps cost the same as one big one. In a flat basket with a high fee, splitting can save a little. See [Flat baskets: one fee](03-swap-fees.md#flat-baskets-one-fee).
 
 **Is it cheaper to go through a third token?**
 Usually not. It normally costs more.

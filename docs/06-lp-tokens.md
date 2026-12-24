@@ -32,6 +32,12 @@ If the basket's tokens settle at different speeds, the name shows the shortest a
 
 The LP token's **symbol**, its short name, is built the same way: **H8C10v1** stands for HOG, 8 tokens and climb 10. The last part is a version number.
 
+### Flat baskets
+
+A flat basket's LP token shows its one fee instead of a climb and settle time. **4T-LH-HV-F0.05** means 4 tokens and a fee of 0.05% on every swap.
+
+Its symbol is **H4Fv1**: HOG, 4 tokens, flat, and a version number.
+
 ## Nobody types these names
 
 The basket writes its LP token's name and symbol itself, from its own settings. Nobody can give an LP token a misleading name.

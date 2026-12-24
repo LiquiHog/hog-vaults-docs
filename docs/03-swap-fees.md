@@ -2,6 +2,8 @@
 
 Every swap pays a **fee**: a small part of what you trade, kept by the basket. Most of it goes to the people who deposited in the basket.
 
+Most of this page is about **climbing baskets**, whose fees change with trading. A **flat basket** has one fee that never changes. See [Flat baskets: one fee](#flat-baskets-one-fee).
+
 ## Each token has a starting fee
 
 When a basket is made, each of its tokens gets its own **starting fee**. A swap starts at both tokens' fees added together.
@@ -32,12 +34,23 @@ The [example basket](example-basket.md#how-a-tokens-fee-climbs) shows how far an
 
 When a token suddenly loses most of its value, traders rush to sell it to every basket that still pays the old price. In many pools they can take nearly all the good tokens within hours.
 
-Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited. How much depends on the basket's climb. [Classic](08-creating-a-basket.md#suggested-settings) baskets have almost none.
+Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited. How much depends on the basket's climb. [Classic](08-creating-a-basket.md#suggested-settings) baskets have almost none, and [flat baskets](#flat-baskets-one-fee) have none.
 
 ## Things that don't avoid the fee
 
-- **Splitting a big swap into small ones.** It costs the same.
+- **Splitting a big swap into small ones.** In a climbing basket, it costs the same.
 - **Depositing one token and withdrawing another.** Both steps pay the fee.
+
+## Flat baskets: one fee
+
+A flat basket has one fee for the whole basket, chosen when it is made. Every swap pays it once, whichever two tokens it uses. It never climbs and never settles.
+
+**Example:** in a flat basket with a 0.3% fee, a swap from ALGO to USDC and a swap from USDC to BTC both pay 0.3%.
+
+- **Big swaps pay a little more.** The fee is taken bit by bit along the swap, so a swap that is big next to the basket pays slightly more than the fee. At 0.3%, a swap worth a tenth of what the basket holds of the token you sell pays about 0.31%. A swap as big as all of it pays about 0.42%. Check your quote.
+- **Splitting can save a little at high fees.** Several smaller swaps can pay slightly less in total than one big one. At a 1% fee, they get you about 0.04% more. At 10%, about 0.4%. At 49%, the highest fee, very large swaps get about 2% to 3% more. Depositors don't lose by it.
+- **No protection if a token collapses.** The fee never climbs, so a flat basket works like a regular pool. See [Risks](10-risks.md#a-token-losing-value).
+- **Lower network fees.** A swap in a flat basket costs about a quarter of a climbing basket's network fee.
 
 ## Who gets the fee
 

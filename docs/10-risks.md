@@ -14,7 +14,7 @@ You own part of **every** token in the basket. If one of them falls, your deposi
 
 If a token suddenly loses almost all its value, traders sell it into the basket in return for the good tokens. The basket's [climbing fee](03-swap-fees.md#why-the-fee-works-this-way) makes each extra sale cost more, so the selling slows down and stops being worth it. Depositors still lose some of the good tokens.
 
-How much the fee protects depends on the basket's [climb](03-swap-fees.md#the-fee-climbs-when-a-token-is-pushed). With a higher climb, the selling stops sooner. A [Classic](08-creating-a-basket.md#suggested-settings) basket has almost no protection: like a regular pool, traders can take most of the good tokens. If selling carries on for days as the fee settles, the losses keep adding up.
+How much the fee protects depends on the basket's [climb](03-swap-fees.md#the-fee-climbs-when-a-token-is-pushed). With a higher climb, the selling stops sooner. A [Classic](08-creating-a-basket.md#suggested-settings) basket has almost no protection, and a [flat basket](03-swap-fees.md#flat-baskets-one-fee) has none: like a regular pool, traders can take most of the good tokens. If selling carries on for days as the fee settles, the losses keep adding up.
 
 - **The protection is strongest at the start.** As the fee settles back, selling can begin again.
 - **A slow decline over weeks is followed all the way down,** because each small push has time to settle.
@@ -22,7 +22,7 @@ How much the fee protects depends on the basket's [climb](03-swap-fees.md#the-fe
 
 ## Swap costs
 
-Big swaps pay more, through [price impact and a climbing fee](02-swapping.md#why-big-swaps-cost-more). Uneven deposits and withdrawals pay the fee on the part that is swapped.
+Big swaps pay more, through [price impact and, in climbing baskets, a climbing fee](02-swapping.md#why-big-swaps-cost-more). Uneven deposits and withdrawals pay the fee on the part that is swapped.
 
 ## A basket is only as good as its tokens
 

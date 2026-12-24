@@ -22,7 +22,7 @@ Traders then bring the price back in line with other markets. This is [arbitrage
 
 ## What you pay
 
-- **The basket's fee.** Each token in a basket has its own fee, and a swap pays both of its tokens' fees added together. [Swap fees](03-swap-fees.md) explains how they work.
+- **The basket's fee.** In a climbing basket, each token has its own fee, and a swap pays both of its tokens' fees added together. In a flat basket, every swap pays the same single fee. [Swap fees](03-swap-fees.md) explains how they work.
 - **Price impact.** Large swaps move the price against you.
 - **Algorand's network fee.** A few cents' worth of ALGO, paid to the network, not to the basket.
 
@@ -31,11 +31,11 @@ Traders then bring the price back in line with other markets. This is [arbitrage
 Two things grow with the size of a swap:
 
 - **Price impact.** Each extra unit you sell gets a slightly worse price.
-- **The fee.** A token's fee climbs as trading pushes it in one direction. A big swap pushes it a long way, so it pays more.
+- **The fee.** In a climbing basket, a token's fee climbs as trading pushes it in one direction. A big swap pushes it a long way, so it pays more. In a flat basket, a big swap pays only a little more than the fee.
 
 There is no size limit. A very large swap simply becomes a bad deal. The [example basket](example-basket.md#what-different-swap-sizes-cost) shows what different sizes cost.
 
-**Splitting a swap does not help.** Many small swaps in a row cost the same as one big one.
+**In a climbing basket, splitting a swap does not help.** Many small swaps in a row cost the same as one big one. In a flat basket with a high fee, splitting can save a little. See [Flat baskets: one fee](03-swap-fees.md#flat-baskets-one-fee).
 
 **Going through a third token usually costs more,** not less.
 

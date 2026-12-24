@@ -33,6 +33,13 @@ Arbitrage keeps a basket's prices close to the rest of the market. It also keeps
 
 **Example:** ALGO rises 20% everywhere. ALGO in the basket is now cheap compared with outside, so traders buy it from the basket until the price matches. When they stop, the basket's value is split 50 / 30 / 20 again.
 
+## Two kinds of basket
+
+- **Climbing baskets.** Each token has its own fee, and that fee climbs when trading keeps pushing the token one way. This protects depositors if a token suddenly loses its value.
+- **Flat baskets.** One fee for every swap, which never changes. They work like a regular pool, with no such protection.
+
+Swapping, depositing and withdrawing work the same way in both. Flat baskets have their own list, separate from climbing baskets, so the two are never mixed up. [Swap fees](03-swap-fees.md) explains both kinds of fee.
+
 ## Your receipt: the LP token
 
 When you deposit, you get **LP tokens** in return. LP stands for "liquidity provider": someone who puts tokens in a basket so others can trade.

@@ -6,6 +6,15 @@ At launch, baskets are created by the LiquiHog team. Opening this up to everyone
 
 There can be more than one basket with the same tokens. Each has its own settings and its own LP token.
 
+## Two kinds of basket
+
+Whoever creates a basket first chooses its kind:
+
+- **Climbing:** each token has its own fee, which climbs when the token is pushed and settles back over time. This protects depositors if a token collapses.
+- **Flat:** one fee for every swap, which never changes. It works like a regular pool, with no such protection, and its swaps cost less in network fees.
+
+[What is a basket?](01-what-is-a-basket.md#two-kinds-of-basket) compares them.
+
 ## What is chosen when a basket is made
 
 | Setting | What it means |
@@ -18,11 +27,13 @@ There can be more than one basket with the same tokens. Each has its own setting
 
 [Swap fees](03-swap-fees.md) explains starting fees, climb and settle times.
 
+A **flat basket** has tokens, weights and **one fee** for the whole basket, from 0.0001% to 49%. It has no climb and no settle times.
+
 **A slower settle time protects depositors better** if that token suddenly loses its value. The trade-off: after a real price move, swaps of that token stay dearer for longer.
 
 ## Suggested settings
 
-These are LiquiHog's suggestions. Whoever creates a basket can choose other values.
+These are LiquiHog's suggestions for climbing baskets. Whoever creates a basket can choose other values. There is no suggested fee for a flat basket: its creator chooses it.
 
 ### Starting fees
 

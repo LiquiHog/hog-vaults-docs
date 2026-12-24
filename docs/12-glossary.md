@@ -12,6 +12,9 @@ A shared collection of two to eight tokens on Algorand. People swap between its 
 ### Climb
 A basket setting that says how fast a token's fee rises when the token is [pushed](#push). A higher climb means a faster rise.
 
+### Climbing basket
+A basket in which each token has its own fee, which climbs when the token is [pushed](#push) and settles back over time.
+
 ### Deposit
 Adding tokens to a basket. You get [LP tokens](#lp-token) in return.
 
@@ -23,6 +26,9 @@ Handing back LP tokens for the same share of every token in the basket. It pays 
 
 ### Fee
 The part of a swap that the basket keeps. 80% goes to depositors and 20% to the platform.
+
+### Flat basket
+A basket with one fee for every swap, which never climbs or settles. It works like a regular pool.
 
 ### Liquidity
 Tokens that are available for others to trade. Depositing in a basket adds liquidity.
@@ -61,7 +67,7 @@ A token meant to keep a steady value, usually one US dollar. USDC is an example.
 How Algorand keeps its network running. Accounts holding ALGO help confirm blocks and can earn rewards for it.
 
 ### Starting fee
-The lowest fee a token in a basket can have. A swap starts at both its tokens' starting fees added together.
+The lowest fee a token in a climbing basket can have. A swap starts at both its tokens' starting fees added together.
 
 ### Swap
 Trading one token for another.
