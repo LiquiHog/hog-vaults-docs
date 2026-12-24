@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t d">
-  <title id="t">What a swap does to the vault</title>
-  <desc id="d">Two jars. Before the swap the vault holds its usual mix of ALGO, USDC and BTC. Someone swaps ALGO for USDC: ALGO goes in and USDC comes out. After the swap the ALGO layer is bigger, the USDC layer is smaller and BTC is unchanged, so ALGO is a little cheaper in the vault.</desc>
+  <title id="t">What a swap does to the basket</title>
+  <desc id="d">Two containers. Before the swap the basket holds its usual mix of ALGO, USDC and BTC. Someone swaps ALGO for USDC: ALGO goes in and USDC comes out. After the swap the ALGO layer is bigger, the USDC layer is smaller and BTC is unchanged, so ALGO is a little cheaper in the basket.</desc>
   <style>
     .ink   { fill: #0f0f14; }
     .muted { fill: #5a5e68; }
@@ -81,5 +81,5 @@
   <text class="small muted" x="319" y="236" text-anchor="middle">ALGO goes in,</text>
   <text class="small muted" x="319" y="254" text-anchor="middle">USDC comes out</text>
 
-  <text class="small muted" x="320" y="360" text-anchor="middle">More ALGO and less USDC: ALGO is now a little cheaper in the vault.</text>
+  <text class="small muted" x="320" y="360" text-anchor="middle">More ALGO and less USDC: ALGO is now a little cheaper in the basket.</text>
 </svg>

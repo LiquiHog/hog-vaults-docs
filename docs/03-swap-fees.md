@@ -1,10 +1,10 @@
 # Swap fees
 
-Every swap pays a **fee**: a small part of what you trade, kept by the vault. Most of it goes to the people who deposited in the vault.
+Every swap pays a **fee**: a small part of what you trade, kept by the basket. Most of it goes to the people who deposited in the basket.
 
 ## Each token has a starting fee
 
-When a vault is made, each of its tokens gets its own **starting fee**. A swap starts at both tokens' fees added together.
+When a basket is made, each of its tokens gets its own **starting fee**. A swap starts at both tokens' fees added together.
 
 **Example:** if ALGO's starting fee is 0.1% and USDC's is 0.01%, a swap between them starts at 0.11%.
 
@@ -12,7 +12,7 @@ When a vault is made, each of its tokens gets its own **starting fee**. A swap s
 
 ![A line chart of one token's fee over time. It starts flat at the starting fee. While swaps keep pushing the token the same way, the fee climbs faster and faster. When the pushing stops, the fee slowly settles back down to the starting fee.](assets/fee-climb-settle.svg)
 
-A token's fee goes up when trading keeps moving it in one direction, either into the vault or out of it. We call that **pushing** the token. The further it is pushed, the faster its fee climbs.
+A token's fee goes up when trading keeps moving it in one direction, either into the basket or out of it. We call that **pushing** the token. The further it is pushed, the faster its fee climbs.
 
 - **A swap pays both tokens' fees.** It pays the climbing fee of the token going in and of the token coming out, added together.
 - **You pay the average along the way.** A big swap starts at a low fee and ends at a higher one. You pay the average of the two.
@@ -24,15 +24,15 @@ A token's fee goes up when trading keeps moving it in one direction, either into
 
 When nobody pushes a token any more, its fee slowly comes back down to the starting fee.
 
-Each token has its own **settle time**, chosen when the vault is made. It is how long the fee takes to come back after a large push. A push twice as big takes twice as long.
+Each token has its own **settle time**, chosen when the basket is made. It is how long the fee takes to come back after a large push. A push twice as big takes twice as long.
 
-The [example vault](example-vault.md#how-a-tokens-fee-climbs) shows how far and how fast one token's fee climbs.
+The [example basket](example-basket.md#how-a-tokens-fee-climbs) shows how far and how fast one token's fee climbs.
 
 ## Why the fee works this way
 
-When a token suddenly loses most of its value, traders rush to sell it to every vault that still pays the old price. In many pools they can take nearly all the good tokens within hours.
+When a token suddenly loses most of its value, traders rush to sell it to every basket that still pays the old price. In many pools they can take nearly all the good tokens within hours.
 
-Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited. How much depends on the vault's climb. [Classic](08-creating-a-vault.md#suggested-settings) vaults have almost none.
+Here, each extra bit of selling costs more than the last, until it stops being worth it. That protects the people who deposited. How much depends on the basket's climb. [Classic](08-creating-a-basket.md#suggested-settings) baskets have almost none.
 
 ## Things that don't avoid the fee
 
@@ -41,7 +41,7 @@ Here, each extra bit of selling costs more than the last, until it stops being w
 
 ## Who gets the fee
 
-**80% goes to depositors.** It stays in the vault and makes every LP token worth more.
+**80% goes to depositors.** It stays in the basket and makes every LP token worth more.
 
 **20% goes to the platform.** It comes out of the fee, so you pay nothing extra. [Earnings](07-earnings.md) has the details.
 

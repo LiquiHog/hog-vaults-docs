@@ -1,6 +1,6 @@
 # Swapping
 
-A **swap** trades one token for another. In a vault you can swap any of its tokens for any other.
+A **swap** trades one token for another. In a basket you can swap any of its tokens for any other.
 
 ## How a swap works
 
@@ -10,21 +10,21 @@ A **swap** trades one token for another. In a vault you can swap any of its toke
 
 It is one step. Either the whole swap goes through or none of it does.
 
-## What a swap does to the vault
+## What a swap does to the basket
 
-![Two jars side by side. Before the swap, the vault holds its usual mix of ALGO, USDC and BTC. After someone swaps ALGO for USDC, the ALGO layer is bigger and the USDC layer is smaller. BTC is unchanged. ALGO is now a little cheaper in the vault and USDC a little dearer.](assets/swap-before-after.svg)
+![Two containers side by side. Before the swap, the basket holds its usual mix of ALGO, USDC and BTC. After someone swaps ALGO for USDC, the ALGO layer is bigger and the USDC layer is smaller. BTC is unchanged. ALGO is now a little cheaper in the basket and USDC a little dearer.](assets/swap-before-after.svg)
 
-When you swap ALGO for USDC, your ALGO goes into the vault and USDC comes out. The vault now holds more ALGO and less USDC. So in this vault, ALGO becomes a little cheaper and USDC a little dearer.
+When you swap ALGO for USDC, your ALGO goes into the basket and USDC comes out. The basket now holds more ALGO and less USDC. So in this basket, ALGO becomes a little cheaper and USDC a little dearer.
 
-That small change in price is called **price impact**. The bigger your swap compared with the vault, the bigger it is.
+That small change in price is called **price impact**. The bigger your swap compared with the basket, the bigger it is.
 
-Traders then bring the price back in line with other markets. This is [arbitrage](01-what-is-a-vault.md#how-prices-follow-the-market).
+Traders then bring the price back in line with other markets. This is [arbitrage](01-what-is-a-basket.md#how-prices-follow-the-market).
 
 ## What you pay
 
-- **The vault's fee.** Each token in a vault has its own fee, and a swap pays both of its tokens' fees added together. [Swap fees](03-swap-fees.md) explains how they work.
+- **The basket's fee.** Each token in a basket has its own fee, and a swap pays both of its tokens' fees added together. [Swap fees](03-swap-fees.md) explains how they work.
 - **Price impact.** Large swaps move the price against you.
-- **Algorand's network fee.** A few cents' worth of ALGO, paid to the network, not to the vault.
+- **Algorand's network fee.** A few cents' worth of ALGO, paid to the network, not to the basket.
 
 ## Why big swaps cost more
 
@@ -33,7 +33,7 @@ Two things grow with the size of a swap:
 - **Price impact.** Each extra unit you sell gets a slightly worse price.
 - **The fee.** A token's fee climbs as trading pushes it in one direction. A big swap pushes it a long way, so it pays more.
 
-There is no size limit. A very large swap simply becomes a bad deal. The [example vault](example-vault.md#what-different-swap-sizes-cost) shows what different sizes cost.
+There is no size limit. A very large swap simply becomes a bad deal. The [example basket](example-basket.md#what-different-swap-sizes-cost) shows what different sizes cost.
 
 **Splitting a swap does not help.** Many small swaps in a row cost the same as one big one.
 
@@ -49,4 +49,4 @@ If the result would be worse than that, the swap fails and you keep your tokens.
 
 **Words on this page:** [swap](12-glossary.md#swap) · [price impact](12-glossary.md#price-impact) · [network fee](12-glossary.md#network-fee) · [slippage](12-glossary.md#slippage) · [arbitrage](12-glossary.md#arbitrage)
 
-[← Previous: What is a vault?](01-what-is-a-vault.md) · [Contents](../README.md) · [Next: Swap fees →](03-swap-fees.md)
+[← Previous: What is a basket?](01-what-is-a-basket.md) · [Contents](../README.md) · [Next: Swap fees →](03-swap-fees.md)

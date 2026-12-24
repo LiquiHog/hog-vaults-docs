@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="t d">
-  <title id="t">A vault is a jar of tokens in set shares</title>
-  <desc id="d">A jar split into three layers by value: ALGO fills half, USDC 30 percent and BTC 20 percent. In a vault worth 100,000 dollars that is 50,000 dollars of ALGO, 30,000 of USDC and 20,000 of BTC.</desc>
+  <title id="t">A basket holds its tokens in set shares</title>
+  <desc id="d">A container split into three layers by value: ALGO fills half, USDC 30 percent and BTC 20 percent. In a basket worth 100,000 dollars that is 50,000 dollars of ALGO, 30,000 of USDC and 20,000 of BTC.</desc>
   <style>
     .ink   { fill: #0f0f14; }
     .muted { fill: #5a5e68; }
@@ -57,6 +57,6 @@
   <text class="label ink" x="340" y="268">ALGO</text>
   <text class="small muted" x="340" y="288">weight 50%, so $50,000</text>
 
-  <text class="big ink" x="340" y="44">One vault, worth $100,000</text>
+  <text class="big ink" x="340" y="44">One basket, worth $100,000</text>
   <text class="small muted" x="340" y="66">Each layer is a share of its value</text>
 </svg>

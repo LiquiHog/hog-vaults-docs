@@ -1,25 +1,25 @@
-# The example vault
+# The example basket
 
-Every example in this guide uses the same vault. Real vaults have their own settings, so their numbers are different. Use this page to get a feel for how things work, not as a promise of what any vault will cost.
+Every example in this guide uses the same basket. Real baskets have their own settings, so their numbers are different. Use this page to get a feel for how things work, not as a promise of what any basket will cost.
 
 ## Its settings
 
-The vault holds three tokens and is worth $100,000.
+The basket holds three tokens and is worth $100,000.
 
 | | ALGO | USDC | BTC |
 |---|---:|---:|---:|
 | Weight | 50% | 30% | 20% |
-| Value in the vault | $50,000 | $30,000 | $20,000 |
+| Value in the basket | $50,000 | $30,000 | $20,000 |
 | Starting fee | 0.1% | 0.01% | 0.1% |
 | Fee settles in | 3 days | 3 days | 3 days |
 
-Its fees climb at a speed called **climb 20**. That means a token's own fee doubles each time trading moves about 3.5% of what the vault holds of that token. Climb 20 is LiquiHog's [Balanced suggestion](08-creating-a-vault.md#suggested-settings) for a vault of this size.
+Its fees climb at a speed called **climb 20**. That means a token's own fee doubles each time trading moves about 3.5% of what the basket holds of that token. Climb 20 is LiquiHog's [Balanced suggestion](08-creating-a-basket.md#suggested-settings) for a basket of this size.
 
 ## How a token's fee climbs
 
-What happens to ALGO's own fee as more and more ALGO is sold to the vault:
+What happens to ALGO's own fee as more and more ALGO is sold to the basket:
 
-| ALGO sold to the vault | ALGO's own fee at that point |
+| ALGO sold to the basket | ALGO's own fee at that point |
 |---:|---:|
 | 0% of its ALGO | 0.1% |
 | 1.7% | 0.14% |
@@ -55,11 +55,11 @@ A swap starts at both tokens' fees added together.
 | $6,000 | $5,140.24 | 0.49% | $4,699.41 | 5.5% |
 | $10,000 | $7,743.95 | 1.7% | $5,087.83 | 36% |
 
-In the bigger swaps, most of what you lose is [price impact](02-swapping.md#what-a-swap-does-to-the-vault), not the fee.
+In the bigger swaps, most of what you lose is [price impact](02-swapping.md#what-a-swap-does-to-the-basket), not the fee.
 
 Swapping $1,000 of ALGO for USDC takes the fee from 0.11% at the start of the swap to 0.17% at its end. On average it pays about 0.14%.
 
-BTC costs more because the vault holds the least of it, so the same swap moves a bigger part of it. A larger vault handles larger swaps at the same cost.
+BTC costs more because the basket holds the least of it, so the same swap moves a bigger part of it. A larger basket handles larger swaps at the same cost.
 
 ## Depositing one token
 
@@ -79,7 +79,7 @@ Taking out $1,000 of ALGO only costs LP tokens worth about $1,006. Taking out $1
 
 ## When prices move apart
 
-If ALGO rises 20% everywhere, the vault ends up worth $109,545. Someone who had simply held the same tokens would have $110,000. Fees are what make up for that gap.
+If ALGO rises 20% everywhere, the basket ends up worth $109,545. Someone who had simply held the same tokens would have $110,000. Fees are what make up for that gap.
 
 ---
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d">
   <title id="t">How to read the LP name 8T-LH-HV-C10-S1d</title>
-  <desc id="d">The LP name 8T-LH-HV-C10-S1d split into its parts. 8T means 8 tokens. LH means LiquiHog. HV means HOG Vault. C10 means climb 10. S1d means fees settle in 1 day. Below it, the symbol H8C10v1: HOG Vault, 8 tokens, climb 10, version number.</desc>
+  <desc id="d">The LP name 8T-LH-HV-C10-S1d split into its parts. 8T means 8 tokens. LH means LiquiHog. HV is the platform's code. C10 means climb 10. S1d means fees settle in 1 day. Below it, the symbol H8C10v1: HOG, 8 tokens, climb 10, version number.</desc>
   <style>
     .ink   { fill: #0f0f14; }
     .muted { fill: #5a5e68; }
@@ -65,11 +65,11 @@
   </g>
   <text class="small ink" x="152.0"    y="134" text-anchor="middle">8 tokens</text>
   <text class="small ink" x="224.0"    y="158" text-anchor="middle">LiquiHog</text>
-  <text class="small ink" x="296.0"    y="134" text-anchor="middle">HOG Vault</text>
+  <text class="small ink" x="296.0"    y="134" text-anchor="middle">platform code</text>
   <text class="small ink" x="380.0" y="158" text-anchor="middle">climb 10</text>
   <text class="small ink" x="476.0" y="134" text-anchor="middle">settles in 1 day</text>
 
   <text class="small muted" x="320" y="214" text-anchor="middle">LP token symbol</text>
   <text class="mono ink" x="320" y="250" font-size="28" font-weight="700" text-anchor="middle">H8C10v1</text>
-  <text class="small muted" x="320" y="280" text-anchor="middle">HOG Vault · 8 tokens · climb 10 · version number</text>
+  <text class="small muted" x="320" y="280" text-anchor="middle">HOG · 8 tokens · climb 10 · version number</text>
 </svg>

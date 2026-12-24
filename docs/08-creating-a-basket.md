@@ -1,19 +1,19 @@
-# Creating a vault
+# Creating a basket
 
 ## Who can create one
 
-At launch, vaults are created by the LiquiHog team. Opening this up to everyone is planned.
+At launch, baskets are created by the LiquiHog team. Opening this up to everyone is planned.
 
-There can be more than one vault with the same tokens. Each has its own settings and its own LP token.
+There can be more than one basket with the same tokens. Each has its own settings and its own LP token.
 
-## What is chosen when a vault is made
+## What is chosen when a basket is made
 
 | Setting | What it means |
 |---|---|
 | **Tokens** | Two to eight tokens |
-| **Weights** | How much of the vault's value each token makes up. See [What is a vault?](01-what-is-a-vault.md#each-token-has-a-set-share) |
+| **Weights** | How much of the basket's value each token makes up. See [What is a basket?](01-what-is-a-basket.md#each-token-has-a-set-share) |
 | **Starting fees** | One for each token. A swap starts at both its tokens' fees added together |
-| **Climb** | One for the whole vault: how fast a token's fee rises when it is pushed |
+| **Climb** | One for the whole basket: how fast a token's fee rises when it is pushed |
 | **Settle times** | One for each token: how long its fee takes to come back down |
 
 [Swap fees](03-swap-fees.md) explains starting fees, climb and settle times.
@@ -22,7 +22,7 @@ There can be more than one vault with the same tokens. Each has its own settings
 
 ## Suggested settings
 
-These are LiquiHog's suggestions. Whoever creates a vault can choose other values.
+These are LiquiHog's suggestions. Whoever creates a basket can choose other values.
 
 ### Starting fees
 
@@ -34,7 +34,7 @@ These are LiquiHog's suggestions. Whoever creates a vault can choose other value
 
 ### Climb and settle times: pick a style
 
-Settings are permanent, so go by the size you expect the vault to reach, not only its first deposit. Smaller vaults get gentler climbs, because an everyday swap is a bigger share of a small vault.
+Settings are permanent, so go by the size you expect the basket to reach, not only its first deposit. Smaller baskets get gentler climbs, because an everyday swap is a bigger share of a small basket.
 
 Click a style to see its numbers.
 
@@ -88,27 +88,27 @@ Settle time: **7 days** for major tokens and stablecoins, **30 days** for riskie
 <details>
 <summary><b>Classic</b>: works like a regular pool, with almost no protection if a token collapses</summary>
 
-Climb **1** and a settle time of **10 minutes** for every token, whatever the vault's size. Fees barely climb.
+Climb **1** and a settle time of **10 minutes** for every token, whatever the basket's size. Fees barely climb.
 
 </details>
 
-The [example vault](example-vault.md) uses the Balanced style for a vault worth $100,000: climb 20, and 3 days for all three of its tokens.
+The [example basket](example-basket.md) uses the Balanced style for a basket worth $100,000: climb 20, and 3 days for all three of its tokens.
 
 ## Settings are fixed forever
 
-Once a vault is made, nobody can change its settings, not even LiquiHog. A vault with different settings is a new vault, with its own LP token.
+Once a basket is made, nobody can change its settings, not even LiquiHog. A basket with different settings is a new basket, with its own LP token.
 
 ## What it costs
 
-Making a vault costs a small one-time amount of about 1 to 2 ALGO, plus Algorand's network fees. It covers the balances Algorand requires the vault to keep. **It is not refunded.**
+Making a basket costs a small one-time amount of about 1 to 2 ALGO, plus Algorand's network fees. It covers the balances Algorand requires the basket to keep. **It is not refunded.**
 
-## Opening the vault
+## Opening the basket
 
-Making a vault is the first step. The second is opening it with the first deposit.
+Making a basket is the first step. The second is opening it with the first deposit.
 
-- **The first deposit sets the opening prices.** The amounts of each token decide what each one costs in the vault.
+- **The first deposit sets the opening prices.** The amounts of each token decide what each one costs in the basket.
 - **Get the prices right.** If they don't match other markets, traders take the difference straight away.
-- **Only whoever created the vault, by paying for it, can open it the first time.** After that, anyone can deposit.
+- **Only whoever created the basket, by paying for it, can open it the first time.** After that, anyone can deposit.
 
 The creator gets LP tokens for that first deposit. From then on, they are a depositor like everyone else.
 

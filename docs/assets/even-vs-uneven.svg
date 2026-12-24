@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" role="img" aria-labelledby="t d">
   <title id="t">An even deposit next to a deposit of only one token</title>
-  <desc id="d">Left: an even deposit of ALGO, USDC and BTC in the vault's own proportions goes straight in, with no fee. Right: a deposit of only ALGO. Half of it is swapped into USDC and BTC first, and only that swapped half pays the fee. Both end with LP tokens.</desc>
+  <desc id="d">Left: an even deposit of ALGO, USDC and BTC in the basket's own proportions goes straight in, with no fee. Right: a deposit of only ALGO. Half of it is swapped into USDC and BTC first, and only that swapped half pays the fee. Both end with LP tokens.</desc>
   <style>
     .ink   { fill: #0f0f14; }
     .muted { fill: #5a5e68; }
@@ -58,7 +58,7 @@
   <text class="in" x="100" y="96" text-anchor="middle">ALGO</text>
   <text class="in" x="196" y="96" text-anchor="middle">USDC</text>
   <text class="in-dark" x="256" y="96" text-anchor="middle">BTC</text>
-  <text class="small muted" x="160" y="134" text-anchor="middle">Every token, in the vault's proportions</text>
+  <text class="small muted" x="160" y="134" text-anchor="middle">Every token, in the basket's proportions</text>
   <line class="axis" x1="160" y1="146" x2="160" y2="186" stroke-width="2" marker-end="url(#hd)"/>
   <text class="label ink" x="160" y="216" text-anchor="middle">Goes straight in</text>
   <text class="label good" x="160" y="240" text-anchor="middle">No fee</text>

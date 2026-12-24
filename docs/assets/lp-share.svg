@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="t d">
-  <title id="t">An LP token is a slice of the whole vault</title>
-  <desc id="d">A jar of ALGO, USDC and BTC with a thin slice cut through every layer. Owning 10 percent of the LP tokens means owning 10 percent of every token in the vault: in a 100,000 dollar vault, 5,000 dollars of ALGO, 3,000 of USDC and 2,000 of BTC.</desc>
+  <title id="t">An LP token is a slice of the whole basket</title>
+  <desc id="d">A container of ALGO, USDC and BTC with a thin slice cut through every layer. Owning 10 percent of the LP tokens means owning 10 percent of every token in the basket: in a 100,000 dollar basket, 5,000 dollars of ALGO, 3,000 of USDC and 2,000 of BTC.</desc>
   <style>
     .ink   { fill: #0f0f14; }
     .muted { fill: #5a5e68; }
@@ -56,7 +56,7 @@
   <line class="lead" x1="272" y1="212" x2="330" y2="212"/>
 
   <text class="big ink" x="340" y="120">10% of the LP tokens</text>
-  <text class="small muted" x="340" y="144">is 10% of every token in the vault</text>
+  <text class="small muted" x="340" y="144">is 10% of every token in the basket</text>
 
   <rect class="algo" x="340" y="176" width="16" height="16" rx="3"/>
   <text class="label ink" x="366" y="190">$5,000 of ALGO</text>
@@ -65,5 +65,5 @@
   <rect class="btc" x="340" y="240" width="16" height="16" rx="3"/>
   <text class="label ink" x="366" y="254">$2,000 of BTC</text>
 
-  <text class="small muted" x="340" y="290">in a vault worth $100,000</text>
+  <text class="small muted" x="340" y="290">in a basket worth $100,000</text>
 </svg>
